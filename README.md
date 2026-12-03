@@ -2,23 +2,13 @@
 
 I lead digital products end to end, from research to interface, and my work process runs on AI agents I built myself.
 
-### Arrimo
+I'm a Product Designer with a background in graphic design. For clients in health, finance, logistics, retail and e-commerce I design sites, apps and web systems. On each project I research the market, the competitors and how the product will be used, which sets the scope. Then I make the product's brand and design system and build a working React prototype to test the flows before development starts.
 
-<a href="https://marcosbricches.pages.dev/work/arrimo/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/arrimo-dark.a524369.png"><img src="assets/arrimo-light.c018f2c.png" alt="Arrimo's launch page, Sem esperar no escuro., on a desktop and a phone: the statement on petrol beside sunlit architecture from a 58° cut, the claim in analysis on day 9 of 30 on a phone"></picture></a>
+I've worked with companies such as [Viva Maracanã](https://www.vivamaracana.com.br/pt), [Solar Coca-Cola](https://play.google.com/store/apps/details?id=br.com.solarbr.solarapp), [Valore](https://web.valoreprivate.com/), [Classe A](https://classealocadora.com.br/), [eCava](https://ecava.com.br/), [Bel Galeria de Arte](https://belgaleriadearte.com.br/), [PC&P](https://pcepcontabil.com.br/), [Callistra](https://callistra.com.br/) and Monster Films.
 
-A claim follow-up on the 30-day clock of Brazil's insurance contract law, made as an end-to-end case study for a fictional large insurer. I took it from research on public complaints through strategy, brand, product, launch and evaluation, every stage run on the AI work process I built. Only the company is fictional, and the rules, figures and complaints are real and cited.
+My case studies, each taken from research to a live product, are on [marcosbricches.pages.dev](https://marcosbricches.pages.dev).
 
-[Case study](https://marcosbricches.pages.dev/work/arrimo/) · [Live demo](https://arrimo.pages.dev) · [Brandbook (PDF)](https://marcosbricches.pages.dev/work/arrimo/arrimo-livro-da-marca.pdf)
-
-### Tulha
-
-<a href="https://marcosbricches.pages.dev/work/tulha/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tulha-dark.0e74a98.png"><img src="assets/tulha-light.30310f4.png" alt="Tulha's exception queue on a desktop and a phone: 63 supplier invoices waiting for a decision, sorted by deadline, the oldest three days overdue"></picture></a>
-
-An intake desk for supplier invoices that don't match the purchase order, made as an end-to-end case study for a fictional large distributor. I took it from research through strategy, brand, product, rollout and evaluation, on the same AI work process.
-
-[Case study](https://marcosbricches.pages.dev/work/tulha/) · [Live demo](https://tulha.pages.dev) · [Brandbook (PDF)](https://marcosbricches.pages.dev/work/tulha/tulha-livro-da-marca.pdf)
-
-Every case study, each taken from research to a live product, is on [marcosbricches.pages.dev](https://marcosbricches.pages.dev).
+[Finanças](https://github.com/marcchws/financas) is my own product, a spending app I use every day, and its code is public. You can [try the demo](https://demo-financas.marcos-bricches.workers.dev/) with invented data.
 
 <br>
 
