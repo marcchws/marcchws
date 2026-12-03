@@ -6,9 +6,9 @@ I'm a Product Designer with a background in graphic design. For clients in healt
 
 I've worked with companies such as [Viva Maracanã](https://www.vivamaracana.com.br/pt), [Solar Coca-Cola](https://play.google.com/store/apps/details?id=br.com.solarbr.solarapp), [Valore](https://web.valoreprivate.com/), [Classe A](https://classealocadora.com.br/), [eCava](https://ecava.com.br/), [Bel Galeria de Arte](https://belgaleriadearte.com.br/), [PC&P](https://pcepcontabil.com.br/), [Callistra](https://callistra.com.br/) and Monster Films.
 
-My case studies, each taken from research to a live product, are on [marcosbricches.pages.dev](https://marcosbricches.pages.dev).
+Finanças is my own product, a spending app I use every day. You can [open the app](https://financas-bdz.pages.dev/) or [read about it and try the demo](https://marcosbricches.pages.dev/work/financas/) on my site.
 
-Finanças is my own product, a spending app I use every day. You can [try the demo](https://demo-financas.marcos-bricches.workers.dev/) with invented data.
+My case studies, each taken from research to a live product, are on [marcosbricches.pages.dev](https://marcosbricches.pages.dev).
 
 <br>
 
