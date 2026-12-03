@@ -8,7 +8,7 @@ I've worked with companies such as [Viva Maracanã](https://www.vivamaracana.com
 
 My case studies, each taken from research to a live product, are on [marcosbricches.pages.dev](https://marcosbricches.pages.dev).
 
-[Finanças](https://github.com/marcchws/financas) is my own product, a spending app I use every day, and its code is public. You can [try the demo](https://demo-financas.marcos-bricches.workers.dev/) with invented data.
+Finanças is my own product, a spending app I use every day. You can [try the demo](https://demo-financas.marcos-bricches.workers.dev/) with invented data.
 
 <br>
 
