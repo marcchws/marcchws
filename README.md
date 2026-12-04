@@ -6,12 +6,36 @@ I'm a Product Designer with a background in graphic design. For clients in healt
 
 I've worked with companies such as [Viva Maracanã](https://www.vivamaracana.com.br/pt), [Solar Coca-Cola](https://play.google.com/store/apps/details?id=br.com.solarbr.solarapp), [Valore](https://web.valoreprivate.com/), [Classe A](https://classealocadora.com.br/), [eCava](https://ecava.com.br/), [Bel Galeria de Arte](https://belgaleriadearte.com.br/), [PC&P](https://pcepcontabil.com.br/), [Callistra](https://callistra.com.br/) and Monster Films.
 
-Finanças is my own product, a spending app I use every day. You can [open the app](https://financas-bdz.pages.dev/) or [read about it and try the demo](https://marcosbricches.pages.dev/work/financas/) on my site.
+### Finanças
 
-My case studies, each taken from research to a live product, are on [marcosbricches.pages.dev](https://marcosbricches.pages.dev).
+<a href="https://marcosbricches.pages.dev/work/financas/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/financas-dark.1fde7db.png"><img src="assets/financas-light.ded2995.png" alt="Finanças on a desktop and a phone: today's allowance of R$ 251,70 with what is left until the 30th, the daily check-in and a seven-day streak"></picture></a>
+
+My own product, a spending app I use every day. It spreads what is left after the card invoices and fixed bills over the days until the next salary, so the first thing on screen is how much I can spend today. The demo runs on invented data.
+
+[Open the app](https://financas-bdz.pages.dev/) · [About it, with the demo](https://marcosbricches.pages.dev/work/financas/)
+
+### Arrimo
+
+<a href="https://arrimo.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/arrimo-dark.d181cb5.png"><img src="assets/arrimo-light.96c6f19.png" alt="Arrimo's launch page on a desktop and a phone: Sem esperar no escuro, beside a phone showing a claim on day 9 of 30"></picture></a>
+
+A case study of an insurer's claim follow-up, which shows the driver where the claim stands on the law's 30-day clock. I took it from research to a live product and drew its brand, from the logo to the brandbook.
+
+<a href="https://marcosbricches.pages.dev/work/arrimo/arrimo-livro-da-marca.pdf"><img src="assets/arrimo-brand.ac855d4.png" alt="Pages of Arrimo's brandbook: the cover, the logo, the colours, the logo versions, two posters and the sign on a building"></a>
+
+[Case study](https://marcosbricches.pages.dev/work/arrimo/) · [Live demo](https://arrimo.pages.dev) · [Brandbook (PDF)](https://marcosbricches.pages.dev/work/arrimo/arrimo-livro-da-marca.pdf)
+
+### Tulha
+
+<a href="https://tulha.pages.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tulha-dark.3cdf792.png"><img src="assets/tulha-light.b1f9001.png" alt="Tulha's exception queue on a desktop and a phone: 63 invoices waiting for a decision, the oldest three days overdue"></picture></a>
+
+An intake desk for a warehouse's supplier invoices that don't match the order, where each one waits for a decision with its deadline. Same path as Arrimo: research, brand and a live product.
+
+<a href="https://marcosbricches.pages.dev/work/tulha/tulha-livro-da-marca.pdf"><img src="assets/tulha-brand.de19b43.png" alt="Pages of Tulha's brandbook: the symbol, the signatures, the colours, a delivery truck, the typeface and a recruiting poster"></a>
+
+[Case study](https://marcosbricches.pages.dev/work/tulha/) · [Live demo](https://tulha.pages.dev) · [Brandbook (PDF)](https://marcosbricches.pages.dev/work/tulha/tulha-livro-da-marca.pdf)
 
 <br>
 
-<a href="https://marcosbricches.pages.dev"><img src="assets/footer.07799c5.png" alt="marcosbricches.pages.dev"></a>
+<a href="https://marcosbricches.pages.dev"><img src="assets/footer.c777905.png" alt="marcosbricches.pages.dev"></a>
 
 [marcosbricches.pages.dev](https://marcosbricches.pages.dev) · [LinkedIn](https://www.linkedin.com/in/marcosbricches) · [Behance](https://www.behance.net/marcosbricches) · [marcos.bricches@gmail.com](mailto:marcos.bricches@gmail.com)
