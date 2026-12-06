@@ -1,4 +1,4 @@
-<a href="https://marcosbricches.com"><picture><source media="(max-width: 767px)" srcset="assets/header-phone.a4d357a.png"><img src="assets/header.2e70119.png" alt="Marcos Bricches, Product Designer"></picture></a>
+<a href="https://marcosbricches.com"><picture><source media="(max-width: 767px)" srcset="assets/header-phone.dd70474.png"><img src="assets/header.4e9995b.png" alt="Marcos Bricches, Product Designer"></picture></a>
 
 I'm a Product Designer and I've worked on interfaces for more than five years, on sites, apps and web systems for clients in health, finance, logistics, retail and e-commerce.
 
@@ -36,6 +36,6 @@ An intake desk for a warehouse's supplier invoices that don't match the order, w
 
 <br>
 
-<a href="https://marcosbricches.com"><img src="assets/footer.9133b92.png" alt="marcosbricches.com"></a>
+<a href="https://marcosbricches.com"><img src="assets/footer.af75ba4.png" alt="marcosbricches.com"></a>
 
 [marcosbricches.com](https://marcosbricches.com) · [LinkedIn](https://www.linkedin.com/in/marcosbricches) · [Behance](https://www.behance.net/marcosbricches) · [marcos.bricches@gmail.com](mailto:marcos.bricches@gmail.com)
